@@ -49,3 +49,6 @@ The agent system will automatically delegate to the appropriate specialist based
 - Dummy users (10 customers, 10 vendors) are generated using qwen-plus.
 
 - Product descriptions are enriched with vendor personalities to create unique embeddings.
+
+## Reference
+- [MultiAgentShoppingMallSystem (LangChain-OpenTutorial)](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial/blob/main/19-Cookbook/07-Agent/16-MultiAgentShoppingMallSystem.ipynb)
